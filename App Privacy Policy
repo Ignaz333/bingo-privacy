@@ -1,120 +1,69 @@
- App Privacy Policy
-  
-  Version: 1.27
-  Last updated: July 2026
-  
-  1. Controller under Art. 4 (7) GDPR
-  
-  Niclas Braun
-  Plettenbergstraße 20b
-  21031 Hamburg
-  Email: bingoscann@gmail.com
-  
-  2. Data Processing in the App
-  
-  The app only processes personal data as necessary and in accordance with the following legal bases under Art. 6 GDPR:
-  
-  Firebase Authentication: User ID (UID) for login. On Android, Google Sign-In is used; on iOS, Apple Sign-In is used.
-  Legal basis: Art. 6(1)(b) GDPR
-  
-  Cloud Firestore: Stores bingo cards, draw data, event data, and UID for managing entries. Legal basis: Art. 6(1)(b)
-  GDPR
-  
-  Local storage (Room on Android / SwiftData on iOS): Cards, draws, and settings are stored locally on the device. Legal
-  basis: Art. 6(1)(b) GDPR
-  
-  Text Recognition (OCR):
-  
-  - Android: ML Kit (on-device text recognition, no data sent to Google servers)
-  - iOS: Apple Vision Framework (on-device text recognition)
-  
-  Legal basis: Art. 6(1)(f) GDPR
-  
-  Tesseract OCR (Android only): Local text recognition using open-source software. Legal basis: Art. 6(1)(f) GDPR
-  
-  OpenCV (Android only): Image processing performed locally on the device to improve OCR accuracy. Legal basis: Art.
-  6(1)(f) GDPR
-  
-  Object Detection (YOLO):
-  
-  - Android: TensorFlow Lite YOLO model (on-device)
-  - iOS: CoreML YOLO model (on-device)
-  
-  No image data leaves the device for this processing. Legal basis: Art. 6(1)(f) GDPR
-  
-  Gemini Cloud Scan (Ultra Scan): Used only after explicit user action and token consumption. Images are transmitted in
-  encrypted form to Google servers for AI-based text extraction. Legal basis: Art. 6(1)(a) GDPR
-  
-  Google AdMob: Ads are provided via the AdMob SDK. Personalized ads require explicit consent. If declined,
-  non-personalized ads are shown. On iOS, App Tracking Transparency (ATT) permission is requested before personalized
-  tracking. Legal basis: Art. 6(1)(a) GDPR (personalized), Art. 6(1)(f) GDPR (non-personalized)
-  
-  Rewarded Ads: Optional video ads may be watched to unlock one-time benefits (e.g., additional card saves or scan
-  tokens). Legal basis: Art. 6(1)(a) GDPR
-  
-  Firebase Analytics & Crashlytics: Used to improve app stability and understand usage patterns. Only pseudonymized data
-  is processed. Legal basis: Art. 6(1)(f) GDPR
-  
-  Firebase Remote Config: Used to control feature availability. Only anonymized device metadata is processed. Legal
-  basis: Art. 6(1)(f) GDPR
-  
-  Email support: If you contact us by email, your email address and message will be processed. Legal basis: Art. 6(1)(a)
-  GDPR
-  
-  In-App Purchases:
-  
-  - Android: Google Play Billing
-  - iOS: Apple StoreKit / App Store
-  
-  Purchases (subscriptions, token packs, card packs) are processed via the respective platform. No payment data is
-  stored in the app. Legal basis: Art. 6(1)(b) GDPR
-  
-  Referral System: A unique, non-personal referral ID (MyID) can be shared. No personal data beyond the ID is exchanged
-  between users. Legal basis: Art. 6(1)(b) GDPR
-  
-  3. Hosting & Data Processing
-  
-  Data is processed through:
-  
-  - Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA (Firebase services, Gemini API). Google is
-  certified under the EU-U.S. Data Privacy Framework.
-  - Apple Inc., One Apple Park Way, Cupertino, CA 95014, USA (Sign-In, StoreKit, on-device processing only – no user
-  data transferred for local processing).
-  
-  Data is only transferred outside the EU when an adequate level of data protection is ensured under Art. 45 GDPR or
-  appropriate safeguards exist under Art. 46 GDPR.
-  
-  4. Data Retention
-  
-  User data (e.g., UID and saved cards) is retained until manually deleted by the user. Ad consent can be changed at any
-  time within the app. Support emails are deleted 90 days after resolution. Server logs are anonymized and stored for a
-  maximum of 90 days for technical purposes. Analytics data is retained for up to 14 months by Firebase.
-  
-  5. Your Rights Under the GDPR
-  
-  You have the right to access, correct, delete or restrict the processing of your data, to object to processing, and to
-  data portability. You can delete your data directly in the app under Settings → Account → "Delete Account & Data". You
-  also have the right to lodge a complaint with a supervisory authority.
-  
-  6. App Tracking Transparency (iOS only)
-  
-  On iOS, the app requests your permission via Apple's App Tracking Transparency framework before any cross-app tracking
-  occurs. You can change this permission at any time in your device settings under Settings → Privacy → Tracking.
-  
-  7. Consent Management
-  
-  The app uses Google's User Messaging Platform (UMP) to manage consent for personalized advertising in accordance with
-  GDPR and the ePrivacy Directive. You can change your consent choices at any time in the app under Settings → Privacy
-  Choices.
-  
-  8. Changes to This Privacy Policy
-  
-  This privacy policy may be updated due to legal, technical, or functional changes. The current version is always
-  available in the app and at this URL.
-  
-  9. Contact
-  
-  Niclas Braun
-  Plettenbergstraße 20b
-  21031 Hamburg
-  Email: bingoscann@gmail.com (mailto:bingoscann@gmail.com)
+Controller under Art. 4(7) GDPR and provider under § 5 DDG<br/><br/>
+
+Niclas Braun<br/>Plettenbergstraße 20b<br/>21031 Hamburg, Germany<br/>Email: bingoscann@gmail.com<br/><br/>
+
+<b>2. Your account and game data</b><br/><br/>
+
+Firebase Authentication assigns a pseudonymous user ID (UID). If you link a Google account for sign-in or recovery, Google and Firebase also process your Google account identifier, authentication credentials and, where provided, email address, display name and profile picture URL. We do not receive your Google password.<br/><br/>
+
+We store tickets, events and draws locally using Room for offline use. Firebase Cloud Firestore stores the UID, game data, settings, token balance and purchase status for synchronisation and account features. Without the UID we cannot provide account-based features. Linking a Google account is optional. Legal basis for these services: Art. 6(1)(b) GDPR.<br/><br/>
+
+<b>3. Images and scan results</b><br/><br/>
+
+Local scans use OpenCV, ML Kit and Tesseract OCR to prepare images and recognise text and numbers on your device (Art. 6(1)(b) GDPR). Local recognition itself does not send the image to a server. Cloud scans and improvement uploads are separate operations.<br/><br/>
+
+Gemini scans. If you choose AI recognition, we send image data via our backend to Google Gemini to extract ticket information. Google may log inputs and outputs for security and abuse prevention. The storage period depends on the Google service and its configuration. You can use local recognition without choosing AI. Avoid including people or unrelated personal information in images.<br/><br/>
+
+Scan improvement. If you confirm the separate upload, we store the original and processed images in Google Firebase Cloud Storage with your UID, device model, Android version, time, recognised numbers and text, diagnostic logs and any available Gemini response. We use these files to investigate recognition errors and improve scanning. Declining has no effect on regular scanning. For voluntary written feedback, we store your message, source within the app, language setting, time and, where available, UID and feedback context in Firestore to investigate issues.<br/><br/>
+
+We rely on your consent for these optional AI scans and improvement submissions (Art. 6(1)(a) GDPR). To withdraw consent for submitted material, email us with the approximate time of submission. See section 8.<br/><br/>
+
+<b>4. Configuration, analytics and crashes</b><br/><br/>
+
+Firebase Remote Config uses a Firebase installation ID to deliver settings, version requirements and notices. Our legitimate interest is to maintain a reliable service and manage compatible versions (Art. 6(1)(f) GDPR).<br/><br/>
+
+Google Analytics for Firebase measures use of app features through events, device and app information and identifiers. Firebase Crashlytics records error reports, stack traces, device details and installation identifiers to diagnose failures. We send the account UID to both services, so reports can be linked to an account. Our interests are understanding use and fixing errors (Art. 6(1)(f) GDPR). The current Android app enables analytics at startup independently of your advertising choice. Advertising settings do not switch off analytics or crash reporting.<br/><br/>
+
+<b>5. Advertising and device access</b><br/><br/>
+
+Google AdMob and its mediation partners may process IP addresses, device and advertising identifiers, ad views and interactions to deliver and measure ads and detect fraud. The advertising privacy options list the partners and choices available to you. Watching a rewarded ad is optional. We use completion information to grant the requested benefit (Art. 6(1)(b) GDPR).<br/><br/>
+
+Personalisation requires consent (Art. 6(1)(a) GDPR). Even non-personalised ads can use identifiers. Under § 25 TDDDG, storing or accessing information on your device requires consent unless a statutory exception applies, for example where strictly necessary for a service you expressly request. The current Android app sets the Firebase advertising storage signal to granted independently of your personalisation choice.<br/><br/>
+
+<b>6. Purchases, subscriptions and support</b><br/><br/>
+
+Google Play handles payments. We use purchase and subscription information to verify entitlements and credit tokens. We do not receive your card details. For support we process your email address and message to answer your request. Contract-related processing is based on Art. 6(1)(b) GDPR. For other enquiries our legitimate interest is responding to messages (Art. 6(1)(f) GDPR).<br/><br/>
+
+When you link a subscription to a new account, we transfer the remaining balance once if the old account was deleted or inactive for at least 14 days. We check the last use and deduct welcome tokens already granted to the new account. We do this to restore purchased benefits (Art. 6(1)(b) GDPR) and prevent duplicate free credits (our legitimate interest under Art. 6(1)(f) GDPR).<br/><br/>
+
+<b>7. Recipients and international transfers</b><br/><br/>
+
+We use Google services including Firebase, Gemini, Google Play and AdMob. Firestore selects a database region using country information from the mobile network, SIM or device locale. Regions include the EU, São Paulo (Brazil) and Iowa (USA). Other services, including image processing, storage and advertising, may process data elsewhere.<br/><br/>
+
+For transfers outside the EEA, including to Google LLC in the USA, safeguards may include an applicable adequacy decision (including the EU-US Data Privacy Framework for certified recipients) or EU standard contractual clauses under Art. 46 GDPR. Contact us for details and a copy of applicable safeguards.<br/><br/>
+
+<b>8. Retention and deletion</b><br/><br/>
+
+We keep account and game data until you delete the data or account. You can start account deletion in Settings. For subscribers we retain the UID, remaining balance and welcome bonus status for restoration until transfer or for at most 90 days after deletion. Statutory retention duties and the defence of legal claims may require individual records to be kept longer.<br/><br/>
+
+Improvement uploads are stored separately from your account and may remain after account deletion. The purpose of retention is to reproduce, correct and test the reported issue. Contact us to request deletion. Support emails are deleted within 90 days of resolution. Server logs are retained for up to 90 days for security and troubleshooting (Art. 6(1)(f) GDPR).<br/><br/>
+
+Google begins removing Crashlytics crash reports and associated identifiers after 90 days. Analytics event retention depends on the configured retention period. Withdrawing advertising consent changes future processing and does not by itself delete existing records.<br/><br/>
+
+<b>9. Your rights and withdrawal of consent</b><br/><br/>
+
+You may request access, rectification, erasure, restriction and data portability under Arts. 15–20 GDPR by emailing us. You may withdraw consent at any time without affecting earlier lawful processing (Art. 7(3) GDPR). For ads use Settings → Change privacy settings. For future AI scans disable AI scanning in Settings or decline the scan prompt. You may also contact us by email.<br/><br/>
+
+<b>Right to object under Art. 21 GDPR</b><br/><br/>
+
+You may object on grounds relating to your particular situation to processing based on legitimate interests. We will stop unless we demonstrate compelling overriding grounds or need the data for legal claims. You can object to direct marketing at any time without giving reasons. Email bingoscann@gmail.com.<br/><br/>
+
+You may complain to a supervisory authority, including one where you live or work or where the alleged infringement occurred (Art. 77 GDPR). In Hamburg you can contact the Hamburg Commissioner for Data Protection and Freedom of Information at datenschutz-hamburg.de.<br/><br/>
+
+<b>10. Age and updates</b><br/><br/>
+
+BingoScanner is not directed at children under 16. The current policy is available in the app. Last updated: 20 December 2026.<br/><br/>
+
+<b>11. Imprint (§ 5 DDG)</b><br/><br/>
+
+Provider and contact details are in section 1. Small business under § 19 UStG. No trade register entry. We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG).
