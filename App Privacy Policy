@@ -1,69 +1,114 @@
-Controller under Art. 4(7) GDPR and provider under § 5 DDG<br/><br/>
+Privacy Policy – BingoScanner
+Last updated: 20 December 2026
+1. Privacy policy for BingoScanner on Android
+Controller under Art. 4(7) GDPR and provider under § 5 DDG
 
-Niclas Braun<br/>Plettenbergstraße 20b<br/>21031 Hamburg, Germany<br/>Email: bingoscann@gmail.com<br/><br/>
+Niclas Braun
+Plettenbergstraße 20b
+21031 Hamburg, Germany
+Email: bingoscann@gmail.com
+2. Your account and game data
+Firebase Authentication assigns a pseudonymous user ID (UID). If you link a Google account for sign-in or recovery, Google and Firebase also process your Google account identifier, authentication credentials and, where provided, email address, display name and profile picture URL. We do not receive your Google password.
 
-<b>2. Your account and game data</b><br/><br/>
+We store tickets, events and draws locally using Room for offline use. Firebase Cloud Firestore stores the UID, game data, settings, token balance and purchase status for synchronisation and account features. Without the UID we cannot provide account-based features. Linking a Google account is optional.
 
-Firebase Authentication assigns a pseudonymous user ID (UID). If you link a Google account for sign-in or recovery, Google and Firebase also process your Google account identifier, authentication credentials and, where provided, email address, display name and profile picture URL. We do not receive your Google password.<br/><br/>
+Legal basis for these services: Art. 6(1)(b) GDPR.
+3. Images and scan results
+Local scans
 
-We store tickets, events and draws locally using Room for offline use. Firebase Cloud Firestore stores the UID, game data, settings, token balance and purchase status for synchronisation and account features. Without the UID we cannot provide account-based features. Linking a Google account is optional. Legal basis for these services: Art. 6(1)(b) GDPR.<br/><br/>
+Local scans use OpenCV, ML Kit and Tesseract OCR to prepare images and recognise text and numbers on your device (Art. 6(1)(b) GDPR). Local recognition itself does not send the image to a server. Cloud scans and improvement uploads are separate operations.
 
-<b>3. Images and scan results</b><br/><br/>
+Gemini scans
 
-Local scans use OpenCV, ML Kit and Tesseract OCR to prepare images and recognise text and numbers on your device (Art. 6(1)(b) GDPR). Local recognition itself does not send the image to a server. Cloud scans and improvement uploads are separate operations.<br/><br/>
+If you choose AI recognition, we send image data via our backend to Google Gemini to extract ticket information. Google may log inputs and outputs for security and abuse prevention. The storage period depends on the Google service and its configuration. You can use local recognition without choosing AI. Avoid including people or unrelated personal information in images.
 
-Gemini scans. If you choose AI recognition, we send image data via our backend to Google Gemini to extract ticket information. Google may log inputs and outputs for security and abuse prevention. The storage period depends on the Google service and its configuration. You can use local recognition without choosing AI. Avoid including people or unrelated personal information in images.<br/><br/>
+Scan improvement
 
-Scan improvement. If you confirm the separate upload, we store the original and processed images in Google Firebase Cloud Storage with your UID, device model, Android version, time, recognised numbers and text, diagnostic logs and any available Gemini response. We use these files to investigate recognition errors and improve scanning. Declining has no effect on regular scanning. For voluntary written feedback, we store your message, source within the app, language setting, time and, where available, UID and feedback context in Firestore to investigate issues.<br/><br/>
+If you confirm the separate upload, we store the original and processed images in Google Firebase Cloud Storage with your UID, device model, Android version, time, recognised numbers and text, diagnostic logs and any available Gemini response.
 
-We rely on your consent for these optional AI scans and improvement submissions (Art. 6(1)(a) GDPR). To withdraw consent for submitted material, email us with the approximate time of submission. See section 8.<br/><br/>
+We use these files to investigate recognition errors and improve scanning. Declining has no effect on regular scanning.
 
-<b>4. Configuration, analytics and crashes</b><br/><br/>
+For voluntary written feedback, we store your message, source within the app, language setting, time and, where available, UID and feedback context in Firestore to investigate issues.
 
-Firebase Remote Config uses a Firebase installation ID to deliver settings, version requirements and notices. Our legitimate interest is to maintain a reliable service and manage compatible versions (Art. 6(1)(f) GDPR).<br/><br/>
+We rely on your consent for these optional AI scans and improvement submissions (Art. 6(1)(a) GDPR). To withdraw consent for submitted material, email us with the approximate time of submission. See section 8.
+4. Configuration, analytics and crashes
+Firebase Remote Config uses a Firebase installation ID to deliver settings, version requirements and notices. Our legitimate interest is to maintain a reliable service and manage compatible versions (Art. 6(1)(f) GDPR).
 
-Google Analytics for Firebase measures use of app features through events, device and app information and identifiers. Firebase Crashlytics records error reports, stack traces, device details and installation identifiers to diagnose failures. We send the account UID to both services, so reports can be linked to an account. Our interests are understanding use and fixing errors (Art. 6(1)(f) GDPR). The current Android app enables analytics at startup independently of your advertising choice. Advertising settings do not switch off analytics or crash reporting.<br/><br/>
+Google Analytics for Firebase measures use of app features through events, device and app information and identifiers. Firebase Crashlytics records error reports, stack traces, device details and installation identifiers to diagnose failures.
 
-<b>5. Advertising and device access</b><br/><br/>
+We send the account UID to both services, so reports can be linked to an account. Our interests are understanding use and fixing errors (Art. 6(1)(f) GDPR).
 
-Google AdMob and its mediation partners may process IP addresses, device and advertising identifiers, ad views and interactions to deliver and measure ads and detect fraud. The advertising privacy options list the partners and choices available to you. Watching a rewarded ad is optional. We use completion information to grant the requested benefit (Art. 6(1)(b) GDPR).<br/><br/>
+The current Android app enables analytics at startup independently of your advertising choice. Advertising settings do not switch off analytics or crash reporting.
+5. Advertising and device access
+Google AdMob and its mediation partners may process IP addresses, device and advertising identifiers, ad views and interactions to deliver and measure ads and detect fraud.
 
-Personalisation requires consent (Art. 6(1)(a) GDPR). Even non-personalised ads can use identifiers. Under § 25 TDDDG, storing or accessing information on your device requires consent unless a statutory exception applies, for example where strictly necessary for a service you expressly request. The current Android app sets the Firebase advertising storage signal to granted independently of your personalisation choice.<br/><br/>
+The advertising privacy options list the partners and choices available to you. Watching a rewarded ad is optional. We use completion information to grant the requested benefit (Art. 6(1)(b) GDPR).
 
-<b>6. Purchases, subscriptions and support</b><br/><br/>
+Personalisation requires consent (Art. 6(1)(a) GDPR). Even non-personalised ads can use identifiers.
 
-Google Play handles payments. We use purchase and subscription information to verify entitlements and credit tokens. We do not receive your card details. For support we process your email address and message to answer your request. Contract-related processing is based on Art. 6(1)(b) GDPR. For other enquiries our legitimate interest is responding to messages (Art. 6(1)(f) GDPR).<br/><br/>
+Under § 25 TDDDG, storing or accessing information on your device requires consent unless a statutory exception applies, for example where strictly necessary for a service you expressly request.
 
-When you link a subscription to a new account, we transfer the remaining balance once if the old account was deleted or inactive for at least 14 days. We check the last use and deduct welcome tokens already granted to the new account. We do this to restore purchased benefits (Art. 6(1)(b) GDPR) and prevent duplicate free credits (our legitimate interest under Art. 6(1)(f) GDPR).<br/><br/>
+The current Android app sets the Firebase advertising storage signal to granted independently of your personalisation choice.
+6. Purchases, subscriptions and support
+Google Play handles payments. We use purchase and subscription information to verify entitlements and credit tokens. We do not receive your card details.
 
-<b>7. Recipients and international transfers</b><br/><br/>
+For support we process your email address and message to answer your request. Contract-related processing is based on Art. 6(1)(b) GDPR. For other enquiries our legitimate interest is responding to messages (Art. 6(1)(f) GDPR).
 
-We use Google services including Firebase, Gemini, Google Play and AdMob. Firestore selects a database region using country information from the mobile network, SIM or device locale. Regions include the EU, São Paulo (Brazil) and Iowa (USA). Other services, including image processing, storage and advertising, may process data elsewhere.<br/><br/>
+When you link a subscription to a new account, we transfer the remaining balance once if the old account was deleted or inactive for at least 14 days.
 
-For transfers outside the EEA, including to Google LLC in the USA, safeguards may include an applicable adequacy decision (including the EU-US Data Privacy Framework for certified recipients) or EU standard contractual clauses under Art. 46 GDPR. Contact us for details and a copy of applicable safeguards.<br/><br/>
+We check the last use and deduct welcome tokens already granted to the new account. We do this to restore purchased benefits (Art. 6(1)(b) GDPR) and prevent duplicate free credits (our legitimate interest under Art. 6(1)(f) GDPR).
+7. Recipients and international transfers
+We use Google services including Firebase, Gemini, Google Play and AdMob.
 
-<b>8. Retention and deletion</b><br/><br/>
+Firestore selects a database region using country information from the mobile network, SIM or device locale. Regions include the EU, São Paulo (Brazil) and Iowa (USA).
 
-We keep account and game data until you delete the data or account. You can start account deletion in Settings. For subscribers we retain the UID, remaining balance and welcome bonus status for restoration until transfer or for at most 90 days after deletion. Statutory retention duties and the defence of legal claims may require individual records to be kept longer.<br/><br/>
+Other services, including image processing, storage and advertising, may process data elsewhere.
 
-Improvement uploads are stored separately from your account and may remain after account deletion. The purpose of retention is to reproduce, correct and test the reported issue. Contact us to request deletion. Support emails are deleted within 90 days of resolution. Server logs are retained for up to 90 days for security and troubleshooting (Art. 6(1)(f) GDPR).<br/><br/>
+For transfers outside the EEA, including to Google LLC in the USA, safeguards may include an applicable adequacy decision (including the EU-US Data Privacy Framework for certified recipients) or EU standard contractual clauses under Art. 46 GDPR.
 
-Google begins removing Crashlytics crash reports and associated identifiers after 90 days. Analytics event retention depends on the configured retention period. Withdrawing advertising consent changes future processing and does not by itself delete existing records.<br/><br/>
+Contact us for details and a copy of applicable safeguards.
+8. Retention and deletion
+We keep account and game data until you delete the data or account. You can start account deletion in Settings.
 
-<b>9. Your rights and withdrawal of consent</b><br/><br/>
+For subscribers we retain the UID, remaining balance and welcome bonus status for restoration until transfer or for at most 90 days after deletion.
 
-You may request access, rectification, erasure, restriction and data portability under Arts. 15–20 GDPR by emailing us. You may withdraw consent at any time without affecting earlier lawful processing (Art. 7(3) GDPR). For ads use Settings → Change privacy settings. For future AI scans disable AI scanning in Settings or decline the scan prompt. You may also contact us by email.<br/><br/>
+Statutory retention duties and the defence of legal claims may require individual records to be kept longer.
 
-<b>Right to object under Art. 21 GDPR</b><br/><br/>
+Improvement uploads are stored separately from your account and may remain after account deletion. The purpose of retention is to reproduce, correct and test the reported issue. Contact us to request deletion.
 
-You may object on grounds relating to your particular situation to processing based on legitimate interests. We will stop unless we demonstrate compelling overriding grounds or need the data for legal claims. You can object to direct marketing at any time without giving reasons. Email bingoscann@gmail.com.<br/><br/>
+Support emails are deleted within 90 days of resolution. Server logs are retained for up to 90 days for security and troubleshooting (Art. 6(1)(f) GDPR).
 
-You may complain to a supervisory authority, including one where you live or work or where the alleged infringement occurred (Art. 77 GDPR). In Hamburg you can contact the Hamburg Commissioner for Data Protection and Freedom of Information at datenschutz-hamburg.de.<br/><br/>
+Google begins removing Crashlytics crash reports and associated identifiers after 90 days. Analytics event retention depends on the configured retention period.
 
-<b>10. Age and updates</b><br/><br/>
+Withdrawing advertising consent changes future processing and does not by itself delete existing records.
+9. Your rights and withdrawal of consent
+You may request access, rectification, erasure, restriction and data portability under Arts. 15–20 GDPR by emailing us.
 
-BingoScanner is not directed at children under 16. The current policy is available in the app. Last updated: 20 December 2026.<br/><br/>
+You may withdraw consent at any time without affecting earlier lawful processing (Art. 7(3) GDPR).
+- For ads use Settings → Change privacy settings.
+- For future AI scans disable AI scanning in Settings or decline the scan prompt.
+- You may also contact us by email.
+Right to object under Art. 21 GDPR
+You may object on grounds relating to your particular situation to processing based on legitimate interests.
 
-<b>11. Imprint (§ 5 DDG)</b><br/><br/>
+We will stop unless we demonstrate compelling overriding grounds or need the data for legal claims.
 
-Provider and contact details are in section 1. Small business under § 19 UStG. No trade register entry. We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG).
+You can object to direct marketing at any time without giving reasons.
+
+Email: bingoscann@gmail.com
+
+You may complain to a supervisory authority, including one where you live or work or where the alleged infringement occurred (Art. 77 GDPR).
+
+In Hamburg you can contact the Hamburg Commissioner for Data Protection and Freedom of Information at datenschutz-hamburg.de.
+10. Age and updates
+BingoScanner is not directed at children under 16.
+
+The current policy is available in the app.
+
+Last updated: 20 December 2026.
+11. Imprint (§ 5 DDG)
+Provider and contact details are in section 1.
+
+Small business under § 19 UStG. No trade register entry.
+
+We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG).
